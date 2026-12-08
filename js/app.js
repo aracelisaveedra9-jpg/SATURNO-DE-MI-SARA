@@ -105,7 +105,7 @@ scene.add(new THREE.AmbientLight(0x442233, 0.5));
 
 // Frases de amistad, aprecio y admiración
 const words = [
-    'Te quiero, mi Alee 💖', 'Eres una mujer virtuosa, Aleee 🌷', 'Eres extremadamente bella ✨', 'Bella por dentro y por fuera 🌸', 'Tienes un corazón precioso 💗',
+    'Te quiero, Sara 💖', 'Eres una mujer virtuosa, Sara 🌷', 'Eres extremadamente bella ✨', 'Bella por dentro y por fuera 🌸', 'Tienes un corazón precioso 💗',
     'Tu corazón es de oro 💛', 'Tu bondad ilumina 🌟', 'Eres una personita especial 🦋', 'Tu sonrisa alegra mi día 😊', 'Qué lindo es contar contigo 🫂',
     'Eres luz en cualquier lugar ☀️', 'Tienes una esencia única 🌼', 'Tu nobleza se nota siempre 🤍', 'Lo más lindo está en ti 💐', 'Tu alegría se contagia 😄',
     'Admirable en cada detalle 🌷', 'Siempre tan dulce y amable 🍯', 'Qué hermoso corazón tienes 💓', 'Tu forma de ser es un regalo 🎁', 'Eres belleza y bondad 🌺',
@@ -120,8 +120,8 @@ const words = [
     'Qué admirable eres 💫', 'Eres como una flor 🌷', 'Corazón noble y sincero 🤍', 'Eres pura luz 💡', 'Hay tanta belleza en ti 🌺',
     'Eres especial a tu manera 🦋', 'Tu corazón merece lo mejor 🎀', 'La alegría te queda linda 😄', 'Eres maravillosa, Alee 🌻', 'Gracias por ser tan especial 💛',
     'Qué dulce es tu energía 🌸', 'Una mujer llena de virtudes 👑', 'Siempre tan genuina 🌼', 'El corazón más bonito 💓', 'Tu bondad inspira a todos 🕊️',
-    'Eres única, nunca lo olvides 💎', 'Tu belleza no tiene comparación ✨', 'Qué lindo coincidir contigo 🍀', 'Tienes el don de alegrar 🌞', 'Qué precioso es tu interior 🌷',
-    'Me encanta tu noble corazón 💖', 'Tu compañía es un regalo 🎁', 'Alee, eres muy especial 🌟', 'Aleee, eres bellísima 🌸', 'Gracias por ser tan linda 🤗',
+    'Eres única, nunca lo olvides 💎', 'Tu belleza no tiene comparación sara ✨', 'Qué lindo coincidir contigo 🍀', 'Tienes el don de alegrar 🌞', 'Qué precioso es tu interior 🌷',
+    'Me encanta tu noble corazón 💖', 'Tu compañía es un regalo 🎁', ' eres muy especial 🌟', 'Sara, eres bellísima 🌸', 'Gracias por ser tan linda 🤗',
     'Eres bonita hasta al hablar 😊', 'Tienes una luz serena 🕯️', 'Mujer virtuosa y admirable 🌹', 'Qué bello es tu corazón 💛', 'Siempre serás muy especial 🫶'
 ];
 
