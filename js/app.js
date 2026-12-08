@@ -118,7 +118,7 @@ const words = [
     'Tu corazón abraza a todos 🫂', 'Eres un regalo de la vida 🎁', 'Me alegra tenerte cerca ☀️', 'Tu dulzura es especial 🍓', 'Tu belleza viene de adentro 🌸',
     'Eres amable y generosa 🌼', 'Haces todo más bonito 🌈', 'Nunca dejes de brillar 🌟', 'Tu esencia alegra el alma 💛', 'Una sonrisa que da paz 😊',
     'Qué admirable eres 💫', 'Eres como una flor 🌷', 'Corazón noble y sincero 🤍', 'Eres pura luz 💡', 'Hay tanta belleza en ti 🌺',
-    'Eres especial a tu manera 🦋', 'Tu corazón merece lo mejor 🎀', 'La alegría te queda linda 😄', 'Eres maravillosa, Alee 🌻', 'Gracias por ser tan especial 💛',
+    'Eres especial a tu manera 🦋', 'Tu corazón merece lo mejor 🎀', 'La alegría te queda linda 😄', 'Eres maravillosa, Sara 🌻', 'Gracias por ser tan especial 💛',
     'Qué dulce es tu energía 🌸', 'Una mujer llena de virtudes 👑', 'Siempre tan genuina 🌼', 'El corazón más bonito 💓', 'Tu bondad inspira a todos 🕊️',
     'Eres única, nunca lo olvides 💎', 'Tu belleza no tiene comparación sara ✨', 'Qué lindo coincidir contigo 🍀', 'Tienes el don de alegrar 🌞', 'Qué precioso es tu interior 🌷',
     'Me encanta tu noble corazón 💖', 'Tu compañía es un regalo 🎁', ' eres muy especial 🌟', 'Sara, eres bellísima 🌸', 'Gracias por ser tan linda 🤗',
